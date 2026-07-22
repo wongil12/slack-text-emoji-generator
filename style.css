@@ -1,0 +1,196 @@
+html {
+  background: #17171a;
+}
+
+body {
+  margin: 0;
+  padding: 40px 18px 60px;
+  font-family: "Nanum Gothic", sans-serif;
+  color: #d7d7db;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #f4d35e;
+  margin: 0 0 4px;
+  letter-spacing: -0.5px;
+}
+
+.lead {
+  margin: 0 0 26px;
+  color: #8a8a92;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #1f1f24;
+  color: #eee;
+  border: 1px solid #34343b;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.4;
+  resize: vertical;
+  margin-bottom: 22px;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #f4d35e;
+}
+
+.stage {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.canvas-box {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #2c2c32;
+  /* 투명 배경일 때 비치는 체크무늬 */
+  background: repeating-conic-gradient(#242428 0 25%, #1c1c20 0 50%) 0 0 / 22px
+    22px;
+}
+
+#preview-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  border-radius: 4px;
+}
+
+.side {
+  width: 150px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pick {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pick > span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #9a9aa2;
+}
+
+.pick label {
+  font-size: 13px;
+  color: #8a8a92;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+input[type="color"] {
+  width: 100%;
+  height: 42px;
+  background: none;
+  border: 1px solid #34343b;
+  border-radius: 5px;
+  padding: 3px;
+  cursor: pointer;
+}
+
+.size {
+  margin: 0;
+  font-size: 12px;
+  color: #66666e;
+}
+
+#download-btn {
+  margin-top: 24px;
+  width: 100%;
+  background: #f4d35e;
+  color: #17171a;
+  border: none;
+  border-radius: 6px;
+  padding: 13px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+#download-btn:hover {
+  background: #f7dd7c;
+}
+
+#download-btn:active {
+  transform: translateY(1px);
+}
+
+#download-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+footer {
+  margin-top: 34px;
+  padding-top: 18px;
+  border-top: 1px solid #26262b;
+  font-size: 13px;
+  color: #6c6c74;
+  text-align: center;
+}
+
+footer strong {
+  color: #b6b6bc;
+}
+
+footer a {
+  color: #8a8a92;
+}
+
+footer a:hover {
+  color: #f4d35e;
+}
+
+.gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 8px;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+.gh svg {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .stage {
+    flex-direction: column;
+  }
+  .side {
+    width: 100%;
+    flex-direction: row;
+    align-items: flex-end;
+  }
+  .pick {
+    flex: 1;
+  }
+}
